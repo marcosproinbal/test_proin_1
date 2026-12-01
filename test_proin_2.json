@@ -1,0 +1,15 @@
+{
+  "incidents": [
+    {
+      "id": "PROIN-TEST-004",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "description": "TEST - Obras simuladas",
+      "street": "Avenida de El Vado",
+      "direction": "ONE_DIRECTION",
+      "polyline": "40.638780 -3.163900 40.637990 -3.162640",
+      "starttime": "2026-11-29T09:00:00+01:00",
+      "endtime": "2026-11-29T12:00:00+01:00"
+    }
+  ]
+}
