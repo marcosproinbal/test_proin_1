@@ -1,3 +1,37 @@
 {
-  "incidents": []
+  "incidents": [
+    {
+      "id": "PROIN-TEST-001",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_CONSTRUCTION",
+      "description": "TEST - Obras simuladas",
+      "street": "Via ficticia 1",
+      "direction": "BOTH_DIRECTIONS",
+      "polyline": "40.630000 -3.170000 40.630100 -3.170100",
+      "starttime": "2026-11-29T09:00:00+01:00",
+      "endtime": "2026-11-29T12:00:00+01:00"
+    },
+    {
+      "id": "PROIN-TEST-002",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD_OBJECT",
+      "description": "TEST - Obstaculo simulado",
+      "street": "Via ficticia 2",
+      "direction": "BOTH_DIRECTIONS",
+      "polyline": "40.631000 -3.171000 40.631100 -3.171100",
+      "starttime": "2026-11-29T09:00:00+01:00",
+      "endtime": "2026-11-29T12:00:00+01:00"
+    },
+    {
+      "id": "PROIN-TEST-003",
+      "type": "ROAD_CLOSED",
+      "subtype": "ROAD_CLOSED_CONSTRUCTION",
+      "description": "TEST - Corte simulado",
+      "street": "Via ficticia 3",
+      "direction": "BOTH_DIRECTIONS",
+      "polyline": "40.632000 -3.172000 40.632100 -3.172100",
+      "starttime": "2026-11-29T09:00:00+01:00",
+      "endtime": "2026-11-29T12:00:00+01:00"
+    }
+  ]
 }
